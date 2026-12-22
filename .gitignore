@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+02_genbg_check/results/f[3-8]
+04_basis_replication/verify

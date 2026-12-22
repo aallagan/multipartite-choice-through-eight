@@ -1,0 +1,31 @@
+Order by decreasing cardinality
+low 3,3 P=3/4 rows 6 5 3 
+s,n=3,3 count 1 low 1
+s,n=3,4 count 0 low 0
+s,n=3,5 count 0 low 0
+s,n=3,6 count 0 low 0
+s,n=3,7 count 0 low 0
+s,n=3,8 count 0 low 0
+low 4,4 P=4/6 rows 14 13 11 7 
+s,n=4,4 count 3 low 1
+s,n=4,5 count 2 low 0
+s,n=4,6 count 1 low 0
+s,n=4,7 count 0 low 0
+s,n=4,8 count 0 low 0
+low 5,5 P=5/8 rows 30 29 27 23 15 
+s,n=5,5 count 23 low 1
+s,n=5,6 count 74 low 0
+s,n=5,7 count 117 low 0
+s,n=5,8 count 90 low 0
+low 6,6 P=6/10 rows 62 61 59 55 47 31 
+s,n=6,6 count 428 low 1
+s,n=6,7 count 4073 low 0
+s,n=6,8 count 18789 low 0
+low 7,7 P=7/12 rows 126 125 123 119 111 95 63 
+low 7,7 P=56/96 rows 120 102 85 75 51 45 30 
+s,n=7,7 count 31394 low 2
+s,n=7,8 count 779259 low 0
+low 8,8 P=8/14 rows 254 253 251 247 239 223 191 127 
+low 8,8 P=96/168 rows 248 244 206 173 93 62 147 99 
+s,n=8,8 count 9073340 low 2
+Total 9907594

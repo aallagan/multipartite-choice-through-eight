@@ -1,0 +1,5 @@
+Rows 7 outside types 120 minimum scaled slack 1
+Table 1 7 [-4, 1, -1, -3, -5, -7, -2]
+Rows 8 outside types 247 minimum scaled slack 2
+Table 1 8 [-14, -20, -2, -8, -14, -20, -2, -8]
+Exceptional witnesses, Table 2, critical slopes and eleven-row design passed.
