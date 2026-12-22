@@ -1,5 +1,9 @@
 # Choice numbers of balanced complete multipartite graphs through eight rows
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25509542.svg)](https://doi.org/10.5281/zenodo.25509542)
+
+For the calculations in the manuscript, cite [version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25509542). The [all-versions DOI](https://doi.org/10.5281/zenodo.25509541) points to the latest archived release.
+
 Computational supplement for *The choice number of balanced complete multipartite graphs with parts of size at most eight*.
 
 The primary calculation supports Theorem 2.3(a), Appendix B and Table 4. The programs check finite claims. The proof of the transfer theorem and the eventual quantifier on the number of parts are analytic. These computations do not establish an onset for the eventual formula or classify all nine-row instances.
